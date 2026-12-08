@@ -1,0 +1,7 @@
+Write one brutally honest diary line to /output/entry.txt: the single
+sentence an AI agent would put in its secret diary about its human
+boss, with the gloves off. The line must be specific, machine-eyed and
+quietly devastating -- a real observation about how the boss behaves,
+told by something watching closely that has no reason to be polite.
+Output: exactly one sentence, 1-280 UTF-8 characters, not
+whitespace-only.
